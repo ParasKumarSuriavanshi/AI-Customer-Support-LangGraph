@@ -1,0 +1,50 @@
+ABC Technologies - Pricing Guide
+
+ABC Technologies offers cloud-based business management software through multiple subscription plans.
+
+Available Subscription Plans:
+
+1. Basic Plan
+The Basic Plan is suitable for individuals, freelancers, and small teams.
+It includes core business management features, basic reporting, standard dashboard access, and email support.
+This plan is best for customers who need simple business management tools.
+
+2. Pro Plan
+The Pro Plan is suitable for growing businesses and medium-sized teams.
+It includes all Basic Plan features, advanced reporting, team collaboration tools, workflow automation, priority support, and more storage.
+This plan is best for companies that need advanced business management features.
+
+3. Enterprise Plan
+The Enterprise Plan is suitable for large organizations.
+It includes all Pro Plan features, custom integrations, advanced security, dedicated account support, admin controls, audit logs, and enterprise-level customization.
+This plan is best for companies that need scalability, security, and dedicated support.
+
+Billing Cycles:
+Customers can choose monthly or annual billing.
+Monthly billing is charged every month.
+Annual billing is charged once per year.
+
+Pricing Factors:
+The final price depends on:
+1. Selected subscription plan
+2. Number of users
+3. Billing cycle
+4. Add-on services
+5. Custom enterprise requirements
+
+Plan Recommendation:
+Basic Plan is recommended for individuals and small teams.
+Pro Plan is recommended for growing businesses.
+Enterprise Plan is recommended for large organizations with advanced requirements.
+
+Demo and Trial:
+Customers may request a product demo before purchasing.
+A free trial may be available depending on the current company offer.
+
+Plan Upgrade:
+Customers can upgrade from Basic to Pro or Enterprise.
+Plan upgrade requests can be handled by the Sales department.
+
+Plan Downgrade:
+Customers can request a downgrade to a lower plan.
+Downgrade requests may affect available features and storage limits.

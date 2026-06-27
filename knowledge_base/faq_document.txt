@@ -1,0 +1,61 @@
+ABC Technologies - FAQ Document
+
+Q1. What does ABC Technologies provide?
+ABC Technologies provides cloud-based business management software for individuals, small teams, growing businesses, and enterprise customers.
+
+Q2. What are the available subscription plans?
+ABC Technologies offers Basic, Pro, and Enterprise subscription plans.
+
+Q3. Which plan is suitable for small teams?
+The Basic Plan is suitable for individuals and small teams.
+
+Q4. Which plan is suitable for growing businesses?
+The Pro Plan is suitable for growing businesses that need advanced features and team collaboration.
+
+Q5. Which plan is suitable for large organizations?
+The Enterprise Plan is suitable for large organizations that need customization, advanced security, and dedicated support.
+
+Q6. How can I reset my password?
+Customers can reset their password by clicking the Forgot Password option and following the password reset link sent to their registered email address.
+
+Q7. What should I do if I cannot log in?
+Customers should verify their email and password, check internet connection, reset password, and contact Account Support if the account is locked.
+
+Q8. What should I do if the application crashes?
+Customers should restart the application, clear cache, update the application, check file size and format, and contact Technical Support if the issue continues.
+
+Q9. What should I do if my application crashes while uploading a file?
+Customers should check file size, file format, internet connection, browser compatibility, and try uploading a smaller file.
+
+Q10. How can I get an invoice?
+Customers can download invoices from the billing dashboard or contact the Billing department.
+
+Q11. What should I do if my payment fails?
+Customers should check card details, bank status, available balance, and retry payment. If money is deducted, customers should contact Billing Support with transaction details.
+
+Q12. Can the AI approve my refund?
+No. Refund requests require human supervisor approval.
+
+Q13. Can the AI cancel my subscription automatically?
+No. Subscription cancellation requests require human supervisor approval.
+
+Q14. Can the AI close my account automatically?
+No. Account closure requests require human supervisor approval.
+
+Q15. Can I ask for compensation?
+Customers can request compensation, but compensation requests require human supervisor review and approval.
+
+Q16. Can I escalate my issue to management?
+Yes, customers can request escalation to management. Such requests must be forwarded to a human supervisor.
+
+Q17. What information should I provide for technical support?
+Customers should provide the issue description, error message, screenshot, device details, browser or application version, and the time the issue occurred.
+
+Q18. What information should I provide for billing support?
+Customers should provide customer ID, invoice number, transaction ID, payment date, subscription plan, and issue details.
+
+Q19. What information should I provide for account support?
+Customers should provide registered email, customer ID, account status, and the account-related issue.
+
+Q20. What happens when human approval is required?
+The AI system forwards the request to a human supervisor and informs the customer that the request is pending review.

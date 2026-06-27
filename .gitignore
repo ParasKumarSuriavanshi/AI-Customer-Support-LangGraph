@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+customer_support_vector_db/
+*.faiss
+*.pkl
+
+.DS_Store
+.vscode/

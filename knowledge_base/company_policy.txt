@@ -1,0 +1,41 @@
+ABC Technologies - Company Policy Document
+
+ABC Technologies provides cloud-based business management software to customers worldwide.
+
+Support Policy:
+ABC Technologies provides customer support for product information, technical issues, billing queries, refund requests, account management, and subscription-related queries.
+
+Department Routing Policy:
+Sales department handles product information, subscription plans, pricing details, product demos, and plan recommendations.
+Technical Support department handles application errors, installation issues, login problems, upload failures, crashes, and configuration issues.
+Billing department handles invoices, payment issues, refund requests, subscription charges, and billing disputes.
+Account department handles password reset, profile updates, account activation, account deactivation, and account closure requests.
+
+Human Approval Policy:
+The AI support system must not automatically approve high-risk requests.
+The following requests must always be reviewed by a human supervisor before final approval:
+1. Refund requests
+2. Subscription cancellation requests
+3. Account closure requests
+4. Compensation requests
+5. Escalation to management
+
+Refund Policy:
+Customers may request a refund for eligible subscriptions.
+However, refund approval depends on company policy, subscription type, payment history, and supervisor review.
+The AI system may acknowledge the refund request but must not approve or reject the refund automatically.
+
+Subscription Cancellation Policy:
+Customers can request cancellation of their subscription.
+Subscription cancellation must be reviewed by a human supervisor before processing.
+
+Account Closure Policy:
+Customers can request account closure.
+Account closure is sensitive because it may permanently remove access to customer data.
+Therefore, account closure requests require human supervisor approval.
+
+Compensation Policy:
+Any request for financial compensation, service credit, or special adjustment must be reviewed by a human supervisor.
+
+Escalation Policy:
+If a customer asks to escalate the matter to management, the request must be forwarded to a human supervisor.
